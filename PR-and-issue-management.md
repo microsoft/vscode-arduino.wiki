@@ -4,6 +4,12 @@ https://github.com/microsoft/vscode-arduino/pulls), merge what's ready, and
 leave feedback where changes are needed. If any changes require a broader design
 discussion, feel free to loop in others from the team.
 
+When merging PRs, label related issues with the `fixed-pending-release` label and
+and leave comments explaining that a fix for the issue will be included in the
+next release of the extension. If you want additional testing of the fix, include
+a link to the VSIX produced by the CI builds. Automation will automatically close
+`fixed-pending-release` issues the next time a release is tagged.
+
 Issues are triaged at least weekly following this workflow. The goal is to keep
 the list of active issues short, actionable, and easy to query.
 
@@ -41,3 +47,6 @@ A few bits of automation powered by GitHub Actions help support this workflow.
   the `stale` label is added. If the issue is inactive for another 7 days, a
   closed comment is added, the issue is closed, and the `stale` label is
   removed.
+- Issues with the `fixed-pending-release` label are closed when a release tag
+  is pushed. A comment is added explaining that the fix is now available on
+  in the extension marketplace.
