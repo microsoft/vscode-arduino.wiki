@@ -47,6 +47,8 @@ A few bits of automation powered by GitHub Actions help support this workflow.
   the `stale` label is added. If the issue is inactive for another 7 days, a
   closed comment is added, the issue is closed, and the `stale` label is
   removed.
-- Issues with the `fixed-pending-release` label are closed when a release tag
-  is pushed. A comment is added explaining that the fix is now available on
-  in the extension marketplace.
+- Issues with the `fixed-pending-release` label are [closed when a release tag
+  is pushed](
+  https://github.com/microsoft/vscode-arduino/blob/main/.github/workflows/fixed-issues.yml).
+  A comment is added explaining that the fix is now available on in the
+  extension marketplace.
