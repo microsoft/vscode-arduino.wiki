@@ -1,14 +1,24 @@
+# Pull requests
+
 PRs are reviewed at least weekly. We currently don't get a large number of PRs,
 so the review process is not automated. Simply look at [the list of active PRs](
 https://github.com/microsoft/vscode-arduino/pulls), merge what's ready, and
 leave feedback where changes are needed. If any changes require a broader design
 discussion, feel free to loop in others from the team.
 
+PRs opened by external contributors will not run the Azure Pipelines build by
+default, but a successful Azure Pipelines run is required to merge. To run Azure
+Pipelines, [leave a comment on the PR with the text `/azp run`](
+https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers).
+The commenter must have write access to the repository for this to trigger a run.
+
 When merging PRs, label related issues with the `fixed-pending-release` label and
 and leave comments explaining that a fix for the issue will be included in the
 next release of the extension. If you want additional testing of the fix, include
 a link to the VSIX produced by the CI builds. Automation will automatically close
 `fixed-pending-release` issues the next time a release is tagged.
+
+# Issues
 
 Issues are triaged at least weekly following this workflow. The goal is to keep
 the list of active issues short, actionable, and easy to query.
