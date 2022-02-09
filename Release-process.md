@@ -2,7 +2,7 @@ Production releases and release candidates are represented by tags on the `main`
 
 # Release candidate
 
-1. On the `main` branch, update the version in `package.json` and add `-rc` to the end. For example, `"version": "0.5.0-rc"`. For better or worse, vscode-arduino is effectively following [ZeroVer](https://0ver.org/).
+1. On the `main` branch, update the version in [`package.json`](https://github.com/microsoft/vscode-arduino/blob/main/package.json) and add `-rc` to the end. For example, `"version": "0.5.0-rc"`. For better or worse, vscode-arduino is effectively following [ZeroVer](https://0ver.org/).
     1. Major (first) version is always zero.
     2. Minor (second) version is incremented for breaking changes. We define changes as "breaking" if they prevent old files from working in the new version (usually settings) or significantly impact existing workflows. If the change only affects build artifacts, like requiring a rebuild, it is not considered breaking.
     3. Patch (third) version is incremented for all other non-breaking changes.
@@ -25,7 +25,7 @@ git push origin v0.5.0-rc
 
 # Production release
 
-1. On the `main` branch, update the version in `package.json` to remove the `-rc` suffix. For example, `"version": "0.5.0"`.
+1. On the `main` branch, update the version in [`package.json`](https://github.com/microsoft/vscode-arduino/blob/main/package.json) to remove the `-rc` suffix. For example, `"version": "0.5.0"`.
 2. Run `npm install` from the root of the repository.
 3. If needed, update the release date in `CHANGELOG.md`.
 4. Commit the changes directly to `main` and push.
