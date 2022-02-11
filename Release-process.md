@@ -43,3 +43,4 @@ git push origin v0.5.0
 7. Once the build finishes, verify that the [release candidate appears on GitHub](https://github.com/microsoft/vscode-arduino/releases).
 8. Download the release VSIX and [upload it to the VS Code Marketplace extension portal](https://marketplace.visualstudio.com/manage/publishers/vsciot-vscode).
 9. Once the Marketplace finishes validation steps, verify that you can install the new version of vscode-arduino from the Marketplace within VS Code.
+10. Verify that all issues tagged `fixed-pending-release` are closed. There are some issues with this automation that we haven't fully flushed out yet.
