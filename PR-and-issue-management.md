@@ -23,6 +23,16 @@ a link to the VSIX produced by the CI builds. Automation will automatically clos
 Issues are triaged at least weekly following this workflow. The goal is to keep
 the list of active issues short, actionable, and easy to query.
 
+1. [**Query for all issues with the `investigating` label.**](
+   https://github.com/microsoft/vscode-arduino/labels/investigating) These
+   are existing issues that have enough information from the creator and now
+   require investigation from maintainers.
+    - If you have time to investigate and discover that more information is
+      required from the creator, remove the `investigating` label, add the
+      `needs-more-info` label and follow the steps below.
+    - If you have time to investigate and are able to fix the issue, open a
+      PR with the fix and leave a comment on the issue with a PR link.
+    - If you don't have time to investigate, leave the issue alone.
 1. [**Query for all issues with the `needs-more-info` label.**](
    https://github.com/microsoft/vscode-arduino/labels/needs-more-info) These
    are existing issues that require more information from the creator to be
