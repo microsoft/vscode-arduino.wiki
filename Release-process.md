@@ -40,7 +40,7 @@ git tag v0.5.0
 git push origin v0.5.0
 ```
 6. Verify that an [Azure DevOps CI build](https://devdiv.visualstudio.com/DevDiv/_build?definitionId=15479) associated with the tag has started.
-7. Once the build finishes, verify that the [release candidate appears on GitHub](https://github.com/microsoft/vscode-arduino/releases).
+7. Once the build finishes, verify that the [release appears on GitHub](https://github.com/microsoft/vscode-arduino/releases).
 8. Download the release VSIX and [upload it to the VS Code Marketplace extension portal](https://marketplace.visualstudio.com/manage/publishers/vsciot-vscode).
 9. Once the Marketplace finishes validation steps, verify that you can install the new version of vscode-arduino from the Marketplace within VS Code.
 10. Verify that all issues labeled `fixed-pending-release` are closed. There are some issues with this automation that we haven't fully flushed out yet.
