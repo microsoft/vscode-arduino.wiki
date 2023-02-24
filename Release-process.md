@@ -4,24 +4,6 @@ Production releases are represented by tags on the `main` branch. Every producti
 
 Every night, if there have been changes on the `main` branch, [an Azure DevOps pipeline](https://devdiv.visualstudio.com/DevDiv/_build?definitionId=18139) will automatically build the extension and publish it to the VS Code Marketplace as a pre-release. The pre-release version number is based on current release number but has a date-based patch version of the form YYMMDDRRR where RRR is a number that increments if there are multiple pre-releases in the same day.
 
-
-2. Run `npm install` from the root of the repository.
-3. Update `CHANGELOG.md` to describe the changes in the new release.
-4. Commit the changes directly to `main` and push.
-```
-git add package.json package-lock.json CHANGELOG.md
-git commit -m "Pre-release v0.5.0"
-git push
-```
-5. Tag the release candidate with a tag that matches the new version and push the tag.
-```
-git tag v0.5.0-rc
-git push origin v0.5.0-rc
-```
-6. Verify that an [Azure DevOps CI build](https://devdiv.visualstudio.com/DevDiv/_build?definitionId=15479) associated with the tag has started. If the build fails (unlikely because there are no changes aside from version number), investigate the failure and open PRs to fix any issues.
-7. Once the build finishes, verify that the [release candidate appears on GitHub](https://github.com/microsoft/vscode-arduino/releases).
-8. Install the release candidate VSIX in VS Code and validate that [all issues labeled `fixed-pending-release`](https://github.com/microsoft/vscode-arduino/issues?q=is%3Aopen+is%3Aissue+label%3Afixed-pending-release) have been resolved. For higher risk releases, you may also want to share the VSIX with partners for testing.
-
 # Production release
 
 1. On the `main` branch, update the version in [`package.json`](https://github.com/microsoft/vscode-arduino/blob/main/package.json). For example, `"version": "0.5.0"`. For better or worse, vscode-arduino is effectively following [ZeroVer](https://0ver.org/).
